@@ -10,6 +10,9 @@ $OutputEncoding = [System.Text.UTF8Encoding]::new()
 function Show-LocalStatus {
     Write-Host "LOCAL"
     git rev-parse --show-toplevel
+    if (git remote get-url origin 2>$null) {
+        git fetch --prune origin
+    }
     git branch --show-current
     git rev-parse --short HEAD
     git status --short --branch
@@ -21,6 +24,9 @@ function Show-RemoteStatus {
     $remoteCommand = @"
 cd '$RemoteProject' || exit 2
 pwd
+if git remote get-url origin >/dev/null 2>&1; then
+  git fetch --prune origin
+fi
 git branch --show-current 2>/dev/null || true
 git rev-parse --short HEAD 2>/dev/null || true
 git status --short --branch 2>&1 || true
