@@ -1,0 +1,5 @@
+created_at=2026-07-03T00:56:43.996688+08:00
+env_prefix=/share/home/tjfbb/data/chenzhiyu/DTE-FedKD/.conda/envs/dte-fedkd
+python_version=Python 3.11.15
+pip_check=No broken requirements found.
+resolution=server-compatible resolved stack

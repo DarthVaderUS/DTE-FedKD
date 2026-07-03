@@ -1,0 +1,6 @@
+name: dte-fedkd
+channels:
+  - defaults
+dependencies:
+  - python=3.11
+  - pip
