@@ -1,0 +1,45 @@
+# Local tool state
+.agents/
+.codex/
+.vscode/
+.idea/
+
+# Potentially sensitive local-only material
+L40服务器使用须知.pdf
+*.pem
+*.key
+*.ppk
+.env
+.env.*
+
+# Accidental system/cache paths
+%SystemDrive%/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.DS_Store
+Thumbs.db
+
+# Models, datasets, checkpoints, and generated run artifacts
+models/
+checkpoints/
+data/raw/
+data/full/
+runs/logs/
+runs/pids/
+cache/proxy/
+cache/distill/
+*.pt
+*.pth
+*.safetensors
+*.bin
+*.gguf
+*.log
+
+# Python build and environment directories
+.conda/
+build/
+dist/
+*.egg-info/
